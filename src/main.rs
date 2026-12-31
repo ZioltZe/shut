@@ -7,7 +7,7 @@ use eframe::egui;
 
 fn main() {
     let options = eframe::NativeOptions {
-        viewport: egui::ViewportBuilder::default().with_inner_size([250.0, 75.0])
+        viewport: egui::ViewportBuilder::default().with_inner_size([220.0, 75.0])
         .with_app_id("shut").with_decorations(false).with_transparent(true),
         ..Default::default()
     };
